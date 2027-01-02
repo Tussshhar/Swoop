@@ -4,9 +4,11 @@
 
 ## Campus access
 
-The current rollout is an **invite-only pilot at JUIT, Waknaghat**, for enrolled students and invited testers aged 18 or older. Swoop is an independent student project. College endorsement is not implied.
+Students aged 18 or older at JUIT, Waknaghat can join directly with a verified **@juitsolan.in** address. Choose your JUIT account in Google sign-in or enter your college email and request a six-digit code. The same account works on the web and Android.
 
-The login page is public. Use the invited address with Google sign-in or request an email code. Installing the app does not grant access. The film and screenshots use demonstration accounts so anyone can explore the experience without signing in.
+Access for external testers still requires an individual invitation. Swoop is an independent student project. College endorsement is not implied.
+
+The film and screenshots use demonstration accounts so anyone can explore the experience without signing in.
 
 ### Android
 
